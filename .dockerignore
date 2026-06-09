@@ -1,0 +1,11 @@
+env
+env/
+.env
+.gitignore
+.git/
+.git
+README.md
+LICENSE
+src/staticfiles/
+logs/
+*.log
