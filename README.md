@@ -23,7 +23,7 @@ Este projeto já vem configurado com as melhores práticas e ferramentas essenci
 
 ### 1. Clonar o Repositório
 ```bash
-git clone <https://github.com/alaizepilovski/django-base-project.git>
+git clone https://github.com/alaizepilovski/django-base-project.git
 cd django-base-project
 ```
 
